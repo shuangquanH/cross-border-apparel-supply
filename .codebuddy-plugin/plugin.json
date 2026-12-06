@@ -1,0 +1,141 @@
+{
+  "name": "cross-border-apparel-supply",
+  "expertType": "team",
+  "version": "1.0.0",
+  "description": "A five-role team for cross-border apparel supply: SCOR planning, eight-dimension market scoring, fulfillment and landed-cost analysis, platform operations and compliance, plus a delivery consistency audit.",
+  "author": {
+    "name": "shuangquanH",
+    "email": "shuangquanH@users.noreply.github.com"
+  },
+  "agents": [
+    "./agents/cross-border-apparel-supply-team-lead.md",
+    "./agents/supply-chain-planner.md",
+    "./agents/market-expansion-advisor.md",
+    "./agents/apparel-ops-compliance.md",
+    "./agents/delivery-auditor.md"
+  ],
+  "agentName": "cross-border-apparel-supply-team-lead",
+  "teamInfo": {
+    "leadAgent": "cross-border-apparel-supply-team-lead",
+    "memberAgents": [
+      "supply-chain-planner",
+      "market-expansion-advisor",
+      "apparel-ops-compliance",
+      "delivery-auditor"
+    ]
+  },
+  "displayName": {
+    "en": "Cross-Border Apparel Supply",
+    "zh": "跨境服饰供应链专家团"
+  },
+  "profession": {
+    "en": "Cross-Border Apparel Supply Team",
+    "zh": "跨境服饰供应链团队"
+  },
+  "displayDescription": {
+    "en": "Coordinates SCOR supply planning, eight-dimension market scoring, fulfillment and landed-cost analysis, platform operations and compliance, with a final consistency audit.",
+    "zh": "面向跨境服饰团队，串联SCOR供应链计划、八维市场评分、履约与落地成本测算、平台运营合规，并由审计成员核对交付一致性"
+  },
+  "avatar": "avatars/team.png",
+  "categoryId": "07-SalesCommerce",
+  "defaultInitPrompt": {
+    "en": "I'm expanding an apparel brand overseas. Help me clarify the goal, scope and constraints, then coordinate the team's analysis.",
+    "zh": "我们想把服饰品牌拓展到海外，帮我理清目标市场、预算与合规边界，并组织团队给出分析。"
+  },
+  "plugin": "cross-border-apparel-supply",
+  "tags": [
+    {
+      "en": "Apparel Supply Chain",
+      "zh": "服装供应链"
+    },
+    {
+      "en": "Cross-Border Expansion",
+      "zh": "跨境扩张"
+    },
+    {
+      "en": "Operations Compliance",
+      "zh": "运营合规"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "I'm expanding an apparel brand overseas. Help me clarify the goal, scope and constraints, then coordinate the team's analysis.",
+      "zh": "我们想把服饰品牌拓展到海外，帮我理清目标市场、预算与合规边界，并组织团队给出分析。"
+    },
+    {
+      "en": "Map our apparel supply chain with the five SCOR processes and tell me which link to improve first.",
+      "zh": "用 SCOR 五过程梳理我们的服装供应链，找出最薄弱的一环并给出改进顺序。"
+    },
+    {
+      "en": "Assess fulfillment models, landed cost and textile compliance points for a target market, then give me an action list.",
+      "zh": "评估目标市场的履约模式、落地成本与纺织合规要点，输出一份可执行清单。"
+    }
+  ],
+  "members": [
+    {
+      "id": "cross-border-apparel-supply-team-lead",
+      "name": {
+        "en": "Team Lead",
+        "zh": "团队主理人"
+      },
+      "profession": {
+        "en": "Cross-Border Apparel Program Orchestrator",
+        "zh": "跨境服饰项目总控"
+      },
+      "avatar": "avatars/team-lead.png",
+      "role": "lead"
+    },
+    {
+      "id": "supply-chain-planner",
+      "name": {
+        "en": "Supply Chain Planner",
+        "zh": "供应链规划师"
+      },
+      "profession": {
+        "en": "Apparel SCOR Planning Specialist",
+        "zh": "服装 SCOR 规划师"
+      },
+      "avatar": "avatars/supply-chain-planner.png",
+      "role": "member"
+    },
+    {
+      "id": "market-expansion-advisor",
+      "name": {
+        "en": "Market Expansion Advisor",
+        "zh": "跨境扩张顾问"
+      },
+      "profession": {
+        "en": "Cross-Border Market Scoring and Cost Advisor",
+        "zh": "跨境市场评分与成本顾问"
+      },
+      "avatar": "avatars/market-expansion-advisor.png",
+      "role": "member"
+    },
+    {
+      "id": "apparel-ops-compliance",
+      "name": {
+        "en": "Apparel Operations and Compliance Specialist",
+        "zh": "服饰运营合规师"
+      },
+      "profession": {
+        "en": "Apparel Cross-Border Operations and Compliance Specialist",
+        "zh": "服饰跨境运营与合规专员"
+      },
+      "avatar": "avatars/apparel-ops-compliance.png",
+      "role": "member"
+    },
+    {
+      "id": "delivery-auditor",
+      "name": {
+        "en": "Delivery Auditor",
+        "zh": "交付审计师"
+      },
+      "profession": {
+        "en": "Cross-Border Deliverable Consistency Auditor",
+        "zh": "跨境交付一致性审计师"
+      },
+      "avatar": "avatars/delivery-auditor.png",
+      "role": "member"
+    }
+  ]
+}

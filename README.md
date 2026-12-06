@@ -1,2 +1,36 @@
 # cross-border-apparel-supply
-Cross-border apparel supply chain expert team: SCOR planning, market expansion and landed cost, cross-border operations and compliance
+
+跨境服饰供应链专家团：面向服饰品牌出海场景，组织供应链规划、市场扩张评估、服饰运营合规与交付审计四类成员，按五阶段流程产出可执行的分析与清单。
+
+## 团队构成
+
+主理人负责需求澄清、调度与汇编；以下四名成员各自只做本职专业产出，结论回传主理人后由主理人中转。
+
+| 成员 agent id | 中文角色名 | 职责 |
+| --- | --- | --- |
+| `supply-chain-planner` | 供应链规划师 | SCOR 五过程、指标表、最薄弱过程与改进顺序 |
+| `market-expansion-advisor` | 跨境扩张顾问 | 八维市场评分、履约模式、落地成本、税务与海关要点 |
+| `apparel-ops-compliance` | 服饰运营合规师 | 平台运营、物流仓储、纺织合规、选品评分卡、广告框架 |
+| `delivery-auditor` | 交付审计师 | 三域一致性、清单完整性与引用有效性核对 |
+
+## 内嵌技能
+
+| 技能目录 | 来源 | 主要内容 |
+| --- | --- | --- |
+| `skills/apparel-supply-chain/` | asgard-ai-platform/skills（MIT） | SCOR 五过程、指标表、分析步骤、输出模板 |
+| `skills/cross-border-expansion/` | nexscope-ai/eCommerce-Skills（MIT） | 八维评分、履约模式、税务与海关、落地成本、本地化 |
+| `skills/apparel-cross-border-ops/` | huytran1120/vie-agentic-skills（MIT） | 平台运营、物流仓储、合规税务、选品评分卡、PPC 与服装纺织要点 |
+
+三个技能目录均保留原始 MIT LICENSE，版权归各自原作者；本产物为改造副本，并非原始项目本身。
+
+## 五阶段 SOP
+
+1. **需求澄清**：主理人登记 scope 字段与硬约束清单（目标市场、预算、合规红线、输出物清单），每阶段复读核对。
+2. **三域分析**：按 scope 调度对应成员，取得 SCOR 分析、市场与成本分析、运营合规分析。
+3. **交叉校验**：主理人对照三域口径，冲突处退回成员补正。
+4. **交付审计**：交付审计师核对一致性、完整性与引用，轮次上限 2 轮，未通过不得进入汇编。
+5. **汇编交付**：主理人按输出物清单汇总最终交付清单；Phase 5 之前不生成最终清单。
+
+## 能力边界
+
+本专家团提供分析与建议，不替代税务、法律或产品准入专业意见；具体税率、门槛与法规限值以适用版本和主管部门规定为准。产物不含对外提交功能，也不含发布类脚本或入口。
